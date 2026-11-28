@@ -32,7 +32,7 @@ Skill de agente de IA que analisa logs e vulnerabilidades de servidores Linux, p
 
 **Tecnologias:** Python, Bash, Docker, Linux, LLMs
 
-🔗 [Ver repositório]([https://github.com/matheFontenele/gaara-skill]
+🔗 [Ver repositório](https://github.com/matheFontenele/gaara-skill)
 
 ### 📊 TCE-CE: plataforma de dados e análise de risco
 
